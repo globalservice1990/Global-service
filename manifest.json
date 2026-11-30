@@ -1,0 +1,22 @@
+{
+  "name": "GLOBAL SERVICE",
+  "short_name": "GLOBAL SERVICE",
+  "description": "AC & Refrigerator Repair in Bhubaneswar",
+  "start_url": "/Global-service/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d3b4c",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/2OwwOnjW/file-00000000656c8210aa5f63d1bcbde23a.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/2OwwOnjW/file-00000000656c8210aa5f63d1bcbde23a.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+
